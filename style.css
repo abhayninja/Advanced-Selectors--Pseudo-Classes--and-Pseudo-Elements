@@ -1,0 +1,27 @@
+body{
+    background-color: blue;
+    color: azure;
+    font-family: 'Courier New', Courier, monospace;
+}
+h1{
+    color:chocolate
+}
+a{
+    color: black;
+}
+a:hover{
+    color: brown;
+}
+li::before{
+    content: "😊";
+}
+a::after{
+    content: "😊";
+}
+p::first-letter{
+    color:aqua;
+    font-size: 200%;
+}
+li:nth-child(3){
+    background-color: brown;
+}
